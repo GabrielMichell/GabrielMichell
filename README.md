@@ -2,9 +2,9 @@
 
 Faço traduções não oficiais de jogos para **português brasileiro (PT-BR)**, com atenção à clareza, à ambientação e à experiência de quem joga.
 
-## 🎮 Central PT-BR — traduções em um só lugar
+## 🎮 BR Patch Hub — traduções em um só lugar
 
-A [Central PT-BR](https://github.com/GabrielMichell/central-pt-br) é um aplicativo desktop que ajuda a encontrar, instalar, atualizar e remover traduções de jogos da Steam.
+O [BR Patch Hub](https://github.com/GabrielMichell/br-patch-hub) é um aplicativo desktop que ajuda a encontrar, instalar, atualizar e remover traduções de jogos da Steam.
 
 ### Como funciona
 
@@ -15,26 +15,26 @@ A [Central PT-BR](https://github.com/GabrielMichell/central-pt-br) é um aplicat
 5. Antes de instalar, valida o SHA-256, bloqueia caminhos perigosos e cria um backup dos arquivos originais.
 6. Depois, você pode atualizar ou remover a tradução pelo próprio aplicativo, restaurando o backup quando necessário.
 
-A Central não executa instaladores externos `.exe`. Cada projeto informa no catálogo sua versão, compatibilidade, arquivos, destinos relativos e regras especiais de instalação quando necessário.
+O BR Patch Hub não executa instaladores externos `.exe`. Cada projeto informa no catálogo sua versão, compatibilidade, arquivos, destinos relativos e regras especiais de instalação quando necessário.
 
-**[⬇️ Baixar a Central PT-BR v2.2.3](https://github.com/GabrielMichell/central-pt-br/releases/download/v2.2.3/Central-PT-BR.exe)** · [Ver a release](https://github.com/GabrielMichell/central-pt-br/releases/tag/v2.2.3)
+**[⬇️ Baixar a versão mais recente do BR Patch Hub](https://github.com/GabrielMichell/br-patch-hub/releases/latest/download/BR-Patch-Hub.exe)** · [Ver a versão atual](https://github.com/GabrielMichell/br-patch-hub/releases/latest)
 
-**[Conheça a Central PT-BR e veja o código do projeto →](https://github.com/GabrielMichell/central-pt-br)**
+**[Conheça o BR Patch Hub e veja o código do projeto →](https://github.com/GabrielMichell/br-patch-hub)**
 
-## 📸 A Central em funcionamento
+## 📸 O BR Patch Hub em funcionamento
 
-Veja como a Central organiza a biblioteca de jogos, mostra o estado de cada tradução e permite gerenciar a instalação diretamente no aplicativo.
+Veja como o BR Patch Hub organiza a biblioteca de jogos, mostra o estado de cada tradução e permite gerenciar a instalação diretamente no aplicativo.
 
 <p align="center">
-  <img src="./assets/central-biblioteca.png" alt="Biblioteca de traduções da Central PT-BR" width="92%">
+  <img src="./assets/central-biblioteca.png" alt="Biblioteca de traduções do BR Patch Hub" width="92%">
 </p>
 
 <p align="center">
-  <img src="./assets/central-traducao-instalada.png" alt="Detalhes de uma tradução instalada na Central PT-BR" width="49%">
-  <img src="./assets/central-traducao-nao-instalada.png" alt="Detalhes de uma tradução não instalada na Central PT-BR" width="49%">
+  <img src="./assets/central-traducao-instalada.png" alt="Detalhes de uma tradução instalada no BR Patch Hub" width="49%">
+  <img src="./assets/central-traducao-nao-instalada.png" alt="Detalhes de uma tradução não instalada no BR Patch Hub" width="49%">
 </p>
 
-Os projetos e suas versões aparecem no catálogo da Central, que pode ser atualizado sem precisar procurar cada tradução separadamente.
+Os projetos e suas versões aparecem no catálogo do BR Patch Hub, que pode ser atualizado sem precisar procurar cada tradução separadamente.
 
 ## 🔎 Sobre meu trabalho
 

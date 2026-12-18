@@ -36,6 +36,27 @@ Veja como o BR Patch Hub organiza a biblioteca de jogos, mostra o estado de cada
 
 Os projetos e suas versões aparecem no catálogo do BR Patch Hub, que pode ser atualizado sem precisar procurar cada tradução separadamente.
 
+## 💜 AutoLurk — sua live favorita sempre no lurk
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GabrielMichell/AutoLurk/main/docs/banner.svg" alt="AutoLurk" width="92%">
+</p>
+
+O [AutoLurk](https://github.com/GabrielMichell/AutoLurk) é uma extensão de navegador que mantém no **lurk** a sua live favorita online de maior prioridade, **sempre em segundo plano** e gastando pouquíssimo PC. Funciona no Chrome, Edge, Brave, Opera, Vivaldi e Firefox — sem pedir login ou senha, usando a Twitch/Kick já logadas no seu navegador.
+
+### Como funciona
+
+1. Você monta a lista de canais favoritos na ordem de prioridade, arrastando os cards no painel — ou importa os canais que já segue na Twitch.
+2. A extensão abre, numa aba em segundo plano, mutada e em 160p, o primeiro favorito que estiver online.
+3. Se a live fechar ou der raid para outro canal, ela troca sozinha para o próximo favorito online, sem seguir a raid.
+4. Se um favorito de maior prioridade abrir live, ela sobe para ele — esperando se você estiver assistindo à aba atual.
+5. Com ninguém online, ela fecha a aba e verifica só a cada 5 minutos, para economizar PC e internet.
+6. De quebra, ainda tem mensagem automática `!lurk`, resgate opcional de bônus de pontos e drops, e estatísticas de horas por canal.
+
+**[📥 Tutorial de instalação passo a passo](https://github.com/GabrielMichell/AutoLurk/blob/main/docs/INSTALACAO.md)** · [Ver o projeto](https://github.com/GabrielMichell/AutoLurk)
+
+**[Conheça o AutoLurk e veja o código do projeto →](https://github.com/GabrielMichell/AutoLurk)**
+
 ## 🔎 Sobre meu trabalho
 
 - Tradução e revisão de textos de interface e narrativa.

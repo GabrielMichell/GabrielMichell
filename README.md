@@ -21,7 +21,7 @@ Faço traduções não oficiais de jogos para **português brasileiro (PT-BR)**,
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-  <a href="https://github.com/GabrielMichell/AutoLurk"><img src="./assets/capa-autolurk.svg" alt="AutoLurk — sua live favorita sempre no lurk" width="100%"></a>
+  <a href="https://github.com/GabrielMichell/AutoLurk"><img src="./assets/capa-autolurk-print.jpg" alt="AutoLurk — sua live favorita sempre no lurk" width="100%"></a>
   <br>
   <strong>💜 AutoLurk</strong> — sua live favorita sempre no lurk, dentro do próprio painel, mutada e em 160p.
   <br><br>
@@ -76,7 +76,7 @@ O [AutoLurk](https://github.com/GabrielMichell/AutoLurk) é uma extensão de nav
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-  <a href="https://github.com/GabrielMichell/PC-Vital"><img src="./assets/capa-pc-vital.svg" alt="PC Vital — seu PC medido em linguagem simples" width="100%"></a>
+  <a href="https://github.com/GabrielMichell/PC-Vital"><img src="./assets/capa-pc-vital-print.jpg" alt="PC Vital — seu PC medido em linguagem simples" width="100%"></a>
   <br>
   <strong>🩺 PC Vital</strong> — seu PC medido em linguagem simples: temperatura, uso, discos e saúde, sem textão técnico.
   <br><br>
@@ -133,7 +133,7 @@ O [PC Vital](https://github.com/GabrielMichell/PC-Vital) é um aplicativo para W
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-  <a href="https://github.com/GabrielMichell/br-patch-hub"><img src="./assets/capa-br-patch-hub.svg" alt="BR Patch Hub — traduções PT-BR em um só lugar" width="100%"></a>
+  <a href="https://github.com/GabrielMichell/br-patch-hub"><img src="./assets/capa-br-patch-hub-print.jpg" alt="BR Patch Hub — traduções PT-BR em um só lugar" width="100%"></a>
   <br>
   <strong>🎮 BR Patch Hub</strong> — traduções de jogos da Steam para PT-BR: encontre, instale, atualize e remova em um só lugar.
   <br><br>

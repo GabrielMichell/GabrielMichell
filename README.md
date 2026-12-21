@@ -61,9 +61,31 @@ O [AutoLurk](https://github.com/GabrielMichell/AutoLurk) é uma extensão de nav
 
 **[Conheça o AutoLurk e veja o código do projeto →](https://github.com/GabrielMichell/AutoLurk)**
 
-## 🩺 PC Vital
-App para Windows que mede tudo no PC — temperatura, uso, memória, discos, rede e saúde do SSD/HD — em linguagem simples, feito para leigos. Cartões ao vivo clicáveis, alerta de disco em risco, histórico de travamentos traduzido e configurações com tema e cores.
-👉 [Ver o projeto e baixar](https://github.com/GabrielMichell/PC-Vital)
+## 🩺 PC Vital — seu PC medido em linguagem simples
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GabrielMichell/PC-Vital/main/screenshots/01-inicio.png" alt="Tela inicial do PC Vital com os cartões ao vivo" width="100%">
+</p>
+
+O [PC Vital](https://github.com/GabrielMichell/PC-Vital) é um aplicativo para Windows que **mede tudo no seu PC** — temperatura, uso de processador e placa de vídeo, memória, discos, rede, ventoinhas, voltagens e energia — **em linguagem simples, feito para leigos**. Nada de textão técnico: cartões coloridos, ícones grandes e estados fáceis de entender (🟢 bom, 🟠 atenção, 🔴 crítico).
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GabrielMichell/PC-Vital/main/screenshots/02-saude-discos.png" alt="Saúde do SSD/HD no PC Vital" width="49%">
+  <img src="https://raw.githubusercontent.com/GabrielMichell/PC-Vital/main/screenshots/03-detalhes-cpu.png" alt="Detalhes de uso do processador por programa" width="49%">
+</p>
+
+### Como funciona
+
+1. A tela inicial mostra **cartões ao vivo** de tudo: processador, temperaturas, placa de vídeo, memória, rede, armazenamento, saúde do SSD/HD, ventoinhas, energia e tempo ligado.
+2. **Clique num cartão** para ver os detalhes: quais programas estão usando cada recurso, do maior para o menor, com ícone de cada programa e cores de uso.
+3. A aba **Saúde dos discos** mostra vida útil do SSD, setores defeituosos do HD e previsão de falha, com veredito simples — *saúde boa*, *atenção* ou *saúde crítica* — e alerta se um disco estiver em risco.
+4. Clicando num disco, ele mostra **o que está ocupando espaço** nele, pastas maiores primeiro.
+5. A aba **Histórico** traduz travamentos do PC e fechamentos de jogos/programas dos últimos 30 dias, com data, hora e o porquê em linguagem simples.
+6. Nas **Configurações** dá para iniciar com o Windows, fechar para a bandeja, trocar tema escuro/claro e a cor do app, e ajustar alertas de temperatura — tudo fica salvo.
+
+**[⬇️ Baixar o PC Vital para Windows](https://github.com/GabrielMichell/PC-Vital/releases/latest)** · Windows 10/11 64 bits, sem instalar nada.
+
+**[Conheça o PC Vital e veja o código do projeto →](https://github.com/GabrielMichell/PC-Vital)**
 
 ## 🔎 Sobre meu trabalho
 

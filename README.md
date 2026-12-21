@@ -7,124 +7,12 @@
 Faço traduções não oficiais de jogos para **português brasileiro (PT-BR)**, com atenção à clareza, à ambientação e à experiência de quem joga. Também crio **apps e extensões gratuitos**, feitos em linguagem simples pra facilitar sua vida.
 
 <p align="center">
-  <a href="#-twitch-e-lives"><img src="https://img.shields.io/badge/%F0%9F%92%9C_Twitch_e_lives-9146FF?style=for-the-badge" alt="Twitch e lives"></a>
-  <a href="#-pc-útil"><img src="https://img.shields.io/badge/%F0%9F%96%A5%EF%B8%8F_PC_%C3%BAtil-0EA5B7?style=for-the-badge" alt="PC útil"></a>
   <a href="#-jogos"><img src="https://img.shields.io/badge/%F0%9F%8E%AE_Jogos-EC4899?style=for-the-badge" alt="Jogos"></a>
+  <a href="#-pc-útil"><img src="https://img.shields.io/badge/%F0%9F%96%A5%EF%B8%8F_PC_%C3%BAtil-0EA5B7?style=for-the-badge" alt="PC útil"></a>
+  <a href="#-twitch-e-lives"><img src="https://img.shields.io/badge/%F0%9F%92%9C_Twitch_e_lives-9146FF?style=for-the-badge" alt="Twitch e lives"></a>
   <a href="#-sobre-meu-trabalho"><img src="https://img.shields.io/badge/%F0%9F%94%8E_Sobre_meu_trabalho-334155?style=for-the-badge" alt="Sobre meu trabalho"></a>
   <a href="#-contato"><img src="https://img.shields.io/badge/%F0%9F%93%AC_Contato-334155?style=for-the-badge" alt="Contato"></a>
 </p>
-
----
-
-## 💜 Twitch e lives
-
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
-  <a href="https://github.com/GabrielMichell/AutoLurk"><img src="./assets/capa-autolurk-print.jpg" alt="AutoLurk — sua live favorita sempre no lurk" width="100%"></a>
-  <br>
-  <strong>💜 AutoLurk</strong> — sua live favorita sempre no lurk, dentro do próprio painel, mutada e em 160p.
-  <br><br>
-  <img src="https://img.shields.io/github/v/release/GabrielMichell/AutoLurk?label=vers%C3%A3o&color=9146FF" alt="Versão atual do AutoLurk">
-  <img src="https://img.shields.io/github/downloads/GabrielMichell/AutoLurk/total?label=downloads&color=9146FF" alt="Downloads do AutoLurk">
-  <br><br>
-  <strong><a href="https://github.com/GabrielMichell/AutoLurk/releases/latest">⬇️ Baixar</a></strong> ·
-  <strong><a href="https://github.com/GabrielMichell/AutoLurk/blob/main/docs/INSTALACAO.md">📥 Tutorial de instalação</a></strong> ·
-  <strong><a href="https://github.com/GabrielMichell/AutoLurk">👀 Conhecer</a></strong>
-</td>
-<td width="50%" valign="top" align="center">
-  <br><br><br>
-  <strong>✨ Novos projetos dessa prateleira entram aqui</strong>
-  <br>
-  Conforme eu for lançando, cada um ganha sua capa nesta fileira.
-</td>
-</tr>
-</table>
-
-<details>
-<summary><strong>💜 AutoLurk — como funciona e prints</strong></summary>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/GabrielMichell/AutoLurk/main/docs/banner.svg" alt="AutoLurk" width="92%">
-</p>
-
-O [AutoLurk](https://github.com/GabrielMichell/AutoLurk) é uma extensão de navegador que mantém no **lurk** a sua live favorita online de maior prioridade, **dentro do próprio painel**, mutada e em 160p — sem aba em segundo plano — e gastando pouquíssimo PC. Funciona no Chrome, Edge, Brave, Opera, Vivaldi e Firefox — sem pedir login ou senha, usando a Twitch/Kick já logadas no seu navegador.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/GabrielMichell/AutoLurk/main/docs/painel.png" alt="Painel de configuração do AutoLurk" width="92%">
-</p>
-
-### Como funciona
-
-1. Você monta a lista de canais favoritos na ordem de prioridade, arrastando os cards no painel — adicionando cada canal manualmente pelo link da live, com verificação imediata de online.
-2. A extensão roda, dentro do próprio painel, mutada e em 160p, o primeiro favorito que estiver online — sem aba em segundo plano.
-3. Se a live fechar ou der raid para outro canal, ela troca sozinha para o próximo favorito online, sem seguir a raid.
-4. Se um favorito de maior prioridade abrir live, ela sobe para ele — esperando se você estiver assistindo à live atual no painel.
-5. Com ninguém online, ela para a reprodução no painel e verifica só a cada 5 minutos, para economizar PC e internet.
-6. De quebra, ainda tem mensagem automática `!lurk`, resgate opcional de bônus de pontos e drops, e estatísticas de horas por canal.
-
-**[📥 Tutorial de instalação passo a passo](https://github.com/GabrielMichell/AutoLurk/blob/main/docs/INSTALACAO.md)** · [Ver o projeto](https://github.com/GabrielMichell/AutoLurk)
-
-**[Conheça o AutoLurk e veja o código do projeto →](https://github.com/GabrielMichell/AutoLurk)**
-
-</details>
-
----
-
-## 🖥️ PC útil
-
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
-  <a href="https://github.com/GabrielMichell/PC-Vital"><img src="./assets/capa-pc-vital-print.jpg" alt="PC Vital — seu PC medido em linguagem simples" width="100%"></a>
-  <br>
-  <strong>🩺 PC Vital</strong> — seu PC medido em linguagem simples: temperatura, uso, discos e saúde, sem textão técnico.
-  <br><br>
-  <img src="https://img.shields.io/github/v/release/GabrielMichell/PC-Vital?label=vers%C3%A3o&color=0EA5B7" alt="Versão atual do PC Vital">
-  <img src="https://img.shields.io/github/downloads/GabrielMichell/PC-Vital/total?label=downloads&color=0EA5B7" alt="Downloads do PC Vital">
-  <br><br>
-  <strong><a href="https://github.com/GabrielMichell/PC-Vital/releases/latest">⬇️ Baixar</a></strong> ·
-  <strong><a href="https://github.com/GabrielMichell/PC-Vital">👀 Conhecer</a></strong>
-  <br>
-  <sub>Windows 10/11 64 bits, sem instalar nada. Ele mesmo avisa quando sai versão nova e se atualiza sozinho.</sub>
-</td>
-<td width="50%" valign="top" align="center">
-  <br><br><br>
-  <strong>✨ Novos projetos dessa prateleira entram aqui</strong>
-  <br>
-  Conforme eu for lançando, cada um ganha sua capa nesta fileira.
-</td>
-</tr>
-</table>
-
-<details>
-<summary><strong>🩺 PC Vital — como funciona e prints</strong></summary>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/GabrielMichell/PC-Vital/main/screenshots/01-inicio.png" alt="Tela inicial do PC Vital com os cartões ao vivo" width="100%">
-</p>
-
-O [PC Vital](https://github.com/GabrielMichell/PC-Vital) é um aplicativo para Windows que **mede tudo no seu PC** — temperatura, uso de processador e placa de vídeo, memória, discos, rede, ventoinhas, voltagens e energia — **em linguagem simples, feito para leigos**. Nada de textão técnico: cartões coloridos, ícones grandes e estados fáceis de entender (🟢 bom, 🟠 atenção, 🔴 crítico).
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/GabrielMichell/PC-Vital/main/screenshots/02-saude-discos.png" alt="Saúde do SSD/HD no PC Vital" width="49%">
-  <img src="https://raw.githubusercontent.com/GabrielMichell/PC-Vital/main/screenshots/03-detalhes-cpu.png" alt="Detalhes de uso do processador por programa" width="49%">
-</p>
-
-### Como funciona
-
-1. A tela inicial mostra **cartões ao vivo** de tudo: processador, temperaturas, placa de vídeo, memória, rede, armazenamento, saúde do SSD/HD, ventoinhas, energia e tempo ligado.
-2. **Clique num cartão** para ver os detalhes: quais programas estão usando cada recurso, do maior para o menor, com ícone de cada programa e cores de uso.
-3. A aba **Saúde dos discos** mostra vida útil do SSD, setores defeituosos do HD e previsão de falha, com veredito simples — *saúde boa*, *atenção* ou *saúde crítica* — e alerta se um disco estiver em risco.
-4. Clicando num disco, ele mostra **o que está ocupando espaço** nele, pastas maiores primeiro.
-5. A aba **Histórico** traduz travamentos do PC e fechamentos de jogos/programas dos últimos 30 dias, com data, hora e o porquê em linguagem simples.
-6. Nas **Configurações** dá para iniciar com o Windows, fechar para a bandeja, trocar tema escuro/claro e a cor do app, e ajustar alertas de temperatura — tudo fica salvo.
-
-**[⬇️ Baixar o PC Vital para Windows](https://github.com/GabrielMichell/PC-Vital/releases/latest)** · Windows 10/11 64 bits, sem instalar nada.
-
-**[Conheça o PC Vital e veja o código do projeto →](https://github.com/GabrielMichell/PC-Vital)**
-
-</details>
 
 ---
 
@@ -187,6 +75,118 @@ Veja como o BR Patch Hub organiza a biblioteca de jogos, mostra o estado de cada
 </p>
 
 Os projetos e suas versões aparecem no catálogo do BR Patch Hub, que pode ser atualizado sem precisar procurar cada tradução separadamente.
+
+</details>
+
+---
+
+## 🖥️ PC útil
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+  <a href="https://github.com/GabrielMichell/PC-Vital"><img src="./assets/capa-pc-vital-print.jpg" alt="PC Vital — seu PC medido em linguagem simples" width="100%"></a>
+  <br>
+  <strong>🩺 PC Vital</strong> — seu PC medido em linguagem simples: temperatura, uso, discos e saúde, sem textão técnico.
+  <br><br>
+  <img src="https://img.shields.io/github/v/release/GabrielMichell/PC-Vital?label=vers%C3%A3o&color=0EA5B7" alt="Versão atual do PC Vital">
+  <img src="https://img.shields.io/github/downloads/GabrielMichell/PC-Vital/total?label=downloads&color=0EA5B7" alt="Downloads do PC Vital">
+  <br><br>
+  <strong><a href="https://github.com/GabrielMichell/PC-Vital/releases/latest">⬇️ Baixar</a></strong> ·
+  <strong><a href="https://github.com/GabrielMichell/PC-Vital">👀 Conhecer</a></strong>
+  <br>
+  <sub>Windows 10/11 64 bits, sem instalar nada. Ele mesmo avisa quando sai versão nova e se atualiza sozinho.</sub>
+</td>
+<td width="50%" valign="top" align="center">
+  <br><br><br>
+  <strong>✨ Novos projetos dessa prateleira entram aqui</strong>
+  <br>
+  Conforme eu for lançando, cada um ganha sua capa nesta fileira.
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>🩺 PC Vital — como funciona e prints</strong></summary>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GabrielMichell/PC-Vital/main/screenshots/01-inicio.png" alt="Tela inicial do PC Vital com os cartões ao vivo" width="100%">
+</p>
+
+O [PC Vital](https://github.com/GabrielMichell/PC-Vital) é um aplicativo para Windows que **mede tudo no seu PC** — temperatura, uso de processador e placa de vídeo, memória, discos, rede, ventoinhas, voltagens e energia — **em linguagem simples, feito para leigos**. Nada de textão técnico: cartões coloridos, ícones grandes e estados fáceis de entender (🟢 bom, 🟠 atenção, 🔴 crítico).
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GabrielMichell/PC-Vital/main/screenshots/02-saude-discos.png" alt="Saúde do SSD/HD no PC Vital" width="49%">
+  <img src="https://raw.githubusercontent.com/GabrielMichell/PC-Vital/main/screenshots/03-detalhes-cpu.png" alt="Detalhes de uso do processador por programa" width="49%">
+</p>
+
+### Como funciona
+
+1. A tela inicial mostra **cartões ao vivo** de tudo: processador, temperaturas, placa de vídeo, memória, rede, armazenamento, saúde do SSD/HD, ventoinhas, energia e tempo ligado.
+2. **Clique num cartão** para ver os detalhes: quais programas estão usando cada recurso, do maior para o menor, com ícone de cada programa e cores de uso.
+3. A aba **Saúde dos discos** mostra vida útil do SSD, setores defeituosos do HD e previsão de falha, com veredito simples — *saúde boa*, *atenção* ou *saúde crítica* — e alerta se um disco estiver em risco.
+4. Clicando num disco, ele mostra **o que está ocupando espaço** nele, pastas maiores primeiro.
+5. A aba **Histórico** traduz travamentos do PC e fechamentos de jogos/programas dos últimos 30 dias, com data, hora e o porquê em linguagem simples.
+6. Nas **Configurações** dá para iniciar com o Windows, fechar para a bandeja, trocar tema escuro/claro e a cor do app, e ajustar alertas de temperatura — tudo fica salvo.
+
+**[⬇️ Baixar o PC Vital para Windows](https://github.com/GabrielMichell/PC-Vital/releases/latest)** · Windows 10/11 64 bits, sem instalar nada.
+
+**[Conheça o PC Vital e veja o código do projeto →](https://github.com/GabrielMichell/PC-Vital)**
+
+</details>
+
+---
+
+## 💜 Twitch e lives
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+  <a href="https://github.com/GabrielMichell/AutoLurk"><img src="./assets/capa-autolurk-print.jpg" alt="AutoLurk — sua live favorita sempre no lurk" width="100%"></a>
+  <br>
+  <strong>💜 AutoLurk</strong> — sua live favorita sempre no lurk, dentro do próprio painel, mutada e em 160p.
+  <br><br>
+  <img src="https://img.shields.io/github/v/release/GabrielMichell/AutoLurk?label=vers%C3%A3o&color=9146FF" alt="Versão atual do AutoLurk">
+  <img src="https://img.shields.io/github/downloads/GabrielMichell/AutoLurk/total?label=downloads&color=9146FF" alt="Downloads do AutoLurk">
+  <br><br>
+  <strong><a href="https://github.com/GabrielMichell/AutoLurk/releases/latest">⬇️ Baixar</a></strong> ·
+  <strong><a href="https://github.com/GabrielMichell/AutoLurk/blob/main/docs/INSTALACAO.md">📥 Tutorial de instalação</a></strong> ·
+  <strong><a href="https://github.com/GabrielMichell/AutoLurk">👀 Conhecer</a></strong>
+</td>
+<td width="50%" valign="top" align="center">
+  <br><br><br>
+  <strong>✨ Novos projetos dessa prateleira entram aqui</strong>
+  <br>
+  Conforme eu for lançando, cada um ganha sua capa nesta fileira.
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>💜 AutoLurk — como funciona e prints</strong></summary>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GabrielMichell/AutoLurk/main/docs/banner.svg" alt="AutoLurk" width="92%">
+</p>
+
+O [AutoLurk](https://github.com/GabrielMichell/AutoLurk) é uma extensão de navegador que mantém no **lurk** a sua live favorita online de maior prioridade, **dentro do próprio painel**, mutada e em 160p — sem aba em segundo plano — e gastando pouquíssimo PC. Funciona no Chrome, Edge, Brave, Opera, Vivaldi e Firefox — sem pedir login ou senha, usando a Twitch/Kick já logadas no seu navegador.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GabrielMichell/AutoLurk/main/docs/painel.png" alt="Painel de configuração do AutoLurk" width="92%">
+</p>
+
+### Como funciona
+
+1. Você monta a lista de canais favoritos na ordem de prioridade, arrastando os cards no painel — adicionando cada canal manualmente pelo link da live, com verificação imediata de online.
+2. A extensão roda, dentro do próprio painel, mutada e em 160p, o primeiro favorito que estiver online — sem aba em segundo plano.
+3. Se a live fechar ou der raid para outro canal, ela troca sozinha para o próximo favorito online, sem seguir a raid.
+4. Se um favorito de maior prioridade abrir live, ela sobe para ele — esperando se você estiver assistindo à live atual no painel.
+5. Com ninguém online, ela para a reprodução no painel e verifica só a cada 5 minutos, para economizar PC e internet.
+6. De quebra, ainda tem mensagem automática `!lurk`, resgate opcional de bônus de pontos e drops, e estatísticas de horas por canal.
+
+**[📥 Tutorial de instalação passo a passo](https://github.com/GabrielMichell/AutoLurk/blob/main/docs/INSTALACAO.md)** · [Ver o projeto](https://github.com/GabrielMichell/AutoLurk)
+
+**[Conheça o AutoLurk e veja o código do projeto →](https://github.com/GabrielMichell/AutoLurk)**
 
 </details>
 

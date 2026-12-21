@@ -61,6 +61,10 @@ O [AutoLurk](https://github.com/GabrielMichell/AutoLurk) é uma extensão de nav
 
 **[Conheça o AutoLurk e veja o código do projeto →](https://github.com/GabrielMichell/AutoLurk)**
 
+## 🩺 PC Vital
+App para Windows que mede tudo no PC — temperatura, uso, memória, discos, rede e saúde do SSD/HD — em linguagem simples, feito para leigos. Cartões ao vivo clicáveis, alerta de disco em risco, histórico de travamentos traduzido e configurações com tema e cores.
+👉 [Ver o projeto e baixar](https://github.com/GabrielMichell/PC-Vital)
+
 ## 🔎 Sobre meu trabalho
 
 - Tradução e revisão de textos de interface e narrativa.

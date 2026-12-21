@@ -97,9 +97,9 @@ Os projetos e suas versões aparecem no catálogo do BR Patch Hub, que pode ser 
   <sub>Windows 10/11 64 bits, sem instalar nada. Ele mesmo avisa quando sai versão nova e se atualiza sozinho.</sub>
 </td>
 <td width="50%" valign="top" align="center">
-  <img src="./assets/capa-em-breve-pc-util.jpg" alt="Projeto em breve — PC útil" width="100%">
+  <a href="https://github.com/GabrielMichell/Formatou-Pronto"><img src="./assets/capa-formatou-pronto-print.jpg" alt="Formatou? Pronto! — seus programas de volta em um clique" width="100%"></a>
   <br>
-  🖥️ <strong>Projeto em breve</strong> — um novo app útil pro seu PC vem aí. Fica de olho...
+  <strong>📦 Formatou? Pronto!</strong> — formatou o PC? Marque os programas que você quer e ele baixa e instala tudo de uma vez, das fontes oficiais.   <br><br>   <img src="https://img.shields.io/github/v/release/GabrielMichell/Formatou-Pronto?label=vers%C3%A3o&color=0EA5B7" alt="Versão atual do Formatou? Pronto!">   <img src="https://img.shields.io/github/downloads/GabrielMichell/Formatou-Pronto/total?label=downloads&color=0EA5B7" alt="Downloads do Formatou? Pronto!">   <br><br>   <strong><a href="https://github.com/GabrielMichell/Formatou-Pronto/releases/latest">⬇️ Baixar</a></strong> ·   <strong><a href="https://github.com/GabrielMichell/Formatou-Pronto">👀 Conhecer</a></strong>   <br>   <sub>Windows 10/11 64 bits, sem instalar nada. Ele mesmo avisa quando sai versão nova e se atualiza sozinho.</sub>
 </td>
 </tr>
 </table>
@@ -130,6 +130,33 @@ O [PC Vital](https://github.com/GabrielMichell/PC-Vital) é um aplicativo para W
 **[⬇️ Baixar o PC Vital para Windows](https://github.com/GabrielMichell/PC-Vital/releases/latest)** · Windows 10/11 64 bits, sem instalar nada.
 
 **[Conheça o PC Vital e veja o código do projeto →](https://github.com/GabrielMichell/PC-Vital)**
+
+</details>
+
+<details>
+<summary><strong>📦 Formatou? Pronto! — como funciona e prints</strong></summary>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GabrielMichell/Formatou-Pronto/main/screenshots/01-inicio.png" alt="Tela inicial do Formatou? Pronto! com as categorias de programas" width="100%">
+</p>
+
+O [Formatou? Pronto!](https://github.com/GabrielMichell/Formatou-Pronto) é um aplicativo para Windows que **traz seus programas de volta depois de formatar o PC**: você marca o que quer numa lista de **112 programas conhecidos** (ou escolhe um perfil pronto — Básico, Gamer, Trabalho, Estudos, Edição de vídeo, Arquitetura e 3D — e pode combinar vários) e ele **baixa e instala tudo de uma vez, sempre das fontes oficiais**. Nada de crack, nada de site estranho.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GabrielMichell/Formatou-Pronto/main/screenshots/02-perfis.png" alt="Perfis Gamer e Trabalho combinados, 38 programas marcados" width="100%">
+</p>
+
+### Como funciona
+
+1. **Marque os programas** nas categorias, cada um com sua logo de verdade — ou comece por um perfil pronto e ajuste do seu jeito.
+2. Aperte **🚀 Instalar tudo** e acompanhe o progresso em linguagem simples, programa por programa.
+3. Ele **pula o que você já tem**, detecta sua placa de vídeo para sugerir o app certo, avisa se faltar internet ou espaço e só pede para reiniciar no final, se precisar.
+4. Antes de formatar, **salve sua lista** num arquivo; depois é só abrir a lista e ele reinstala tudo igualzinho.
+5. Ele **se atualiza sozinho**: avisa quando sai versão nova e, se você aceitar, baixa, troca e reabre já atualizado.
+
+**[⬇️ Baixar o Formatou? Pronto! para Windows](https://github.com/GabrielMichell/Formatou-Pronto/releases/latest)** · Windows 10/11 64 bits, sem instalar nada.
+
+**[Conheça o Formatou? Pronto! e veja o código do projeto →](https://github.com/GabrielMichell/Formatou-Pronto)**
 
 </details>
 

@@ -33,10 +33,9 @@ Faço traduções não oficiais de jogos para **português brasileiro (PT-BR)**,
   <strong><a href="https://github.com/GabrielMichell/br-patch-hub">👀 Conhecer</a></strong>
 </td>
 <td width="50%" valign="top" align="center">
-  <br><br><br>
-  <strong>✨ Novos projetos dessa prateleira entram aqui</strong>
+  <img src="./assets/capa-em-breve-jogos.jpg" alt="Projeto em breve — Jogos" width="100%">
   <br>
-  Conforme eu for lançando, cada um ganha sua capa nesta fileira.
+  🎮 <strong>Projeto em breve</strong> — uma novidade de jogos vem aí. Fica de olho...
 </td>
 </tr>
 </table>
@@ -98,10 +97,9 @@ Os projetos e suas versões aparecem no catálogo do BR Patch Hub, que pode ser 
   <sub>Windows 10/11 64 bits, sem instalar nada. Ele mesmo avisa quando sai versão nova e se atualiza sozinho.</sub>
 </td>
 <td width="50%" valign="top" align="center">
-  <br><br><br>
-  <strong>✨ Novos projetos dessa prateleira entram aqui</strong>
+  <img src="./assets/capa-em-breve-pc-util.jpg" alt="Projeto em breve — PC útil" width="100%">
   <br>
-  Conforme eu for lançando, cada um ganha sua capa nesta fileira.
+  🖥️ <strong>Projeto em breve</strong> — um novo app útil pro seu PC vem aí. Fica de olho...
 </td>
 </tr>
 </table>
@@ -154,10 +152,9 @@ O [PC Vital](https://github.com/GabrielMichell/PC-Vital) é um aplicativo para W
   <strong><a href="https://github.com/GabrielMichell/AutoLurk">👀 Conhecer</a></strong>
 </td>
 <td width="50%" valign="top" align="center">
-  <br><br><br>
-  <strong>✨ Novos projetos dessa prateleira entram aqui</strong>
+  <img src="./assets/capa-em-breve-twitch.jpg" alt="Projeto em breve — Twitch e lives" width="100%">
   <br>
-  Conforme eu for lançando, cada um ganha sua capa nesta fileira.
+  💜 <strong>Projeto em breve</strong> — uma nova ferramenta pra lives vem aí. Fica de olho...
 </td>
 </tr>
 </table>

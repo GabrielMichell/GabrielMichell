@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#083344"/><stop offset="1" stop-color="#0ea5b7"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<g fill="#ffffff" opacity=".14"><circle cx="700" cy="60" r="120"/><circle cx="80" cy="410" r="100"/><circle cx="640" cy="380" r="60"/></g>
+<g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<rect x="36" y="34" width="190" height="40" rx="20" fill="#000000" opacity=".35"/>
+<text x="131" y="61" text-anchor="middle" font-size="19" font-weight="800" letter-spacing="2" fill="#ffffff">PC ÚTIL</text>
+<text x="400" y="225" text-anchor="middle" font-size="128">🩺</text>
+<text x="400" y="345" text-anchor="middle" font-size="58" font-weight="800" fill="#ffffff">PC Vital</text>
+<text x="400" y="392" text-anchor="middle" font-size="25" fill="#ffffff" opacity=".92">Seu PC medido em linguagem simples</text>
+</g></svg>

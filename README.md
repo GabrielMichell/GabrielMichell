@@ -86,7 +86,7 @@ Os projetos e suas versões aparecem no catálogo do BR Patch Hub, que pode ser 
 <td width="50%" valign="top" align="center">
   <a href="https://github.com/GabrielMichell/PC-Vital"><img src="./assets/capa-pc-vital-print.jpg" alt="PC Vital — seu PC medido em linguagem simples" width="100%"></a>
   <br>
-  <strong>🩺 PC Vital</strong> — seu PC medido em linguagem simples: temperatura, uso, discos e saúde, sem textão técnico.
+  <strong><img src="https://raw.githubusercontent.com/GabrielMichell/PC-Vital/main/logo.png" width="22" align="center" alt="Logo do PC Vital"> PC Vital</strong> — seu PC medido em linguagem simples: temperatura, uso, discos e saúde, sem textão técnico.
   <br><br>
   <a href="https://github.com/GabrielMichell/PC-Vital/releases/latest"><img src="https://img.shields.io/github/v/release/GabrielMichell/PC-Vital?label=vers%C3%A3o&color=0EA5B7" alt="Versão atual do PC Vital"></a>
   <a href="https://github.com/GabrielMichell/PC-Vital/releases/latest"><img src="https://img.shields.io/github/downloads/GabrielMichell/PC-Vital/total?label=downloads&color=0EA5B7" alt="Downloads do PC Vital"></a>
@@ -105,7 +105,7 @@ Os projetos e suas versões aparecem no catálogo do BR Patch Hub, que pode ser 
 </table>
 
 <details>
-<summary><strong>🩺 PC Vital — como funciona e prints</strong></summary>
+<summary><strong><img src="https://raw.githubusercontent.com/GabrielMichell/PC-Vital/main/logo.png" width="22" align="center" alt="Logo do PC Vital"> PC Vital — como funciona e prints</strong></summary>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/GabrielMichell/PC-Vital/main/screenshots/01-inicio.png" alt="Tela inicial do PC Vital com os cartões ao vivo" width="100%">

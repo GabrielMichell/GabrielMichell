@@ -25,8 +25,8 @@ Faço traduções não oficiais de jogos para **português brasileiro (PT-BR)**,
   <br>
   <strong>🎮 BR Patch Hub</strong> — traduções de jogos da Steam para PT-BR: encontre, instale, atualize e remova em um só lugar.
   <br><br>
-  <img src="https://img.shields.io/github/v/release/GabrielMichell/br-patch-hub?label=vers%C3%A3o&color=EC4899" alt="Versão atual do BR Patch Hub">
-  <img src="https://img.shields.io/github/downloads/GabrielMichell/br-patch-hub/total?label=downloads&color=EC4899" alt="Downloads do BR Patch Hub">
+  <a href="https://github.com/GabrielMichell/br-patch-hub/releases/latest"><img src="https://img.shields.io/github/v/release/GabrielMichell/br-patch-hub?label=vers%C3%A3o&color=EC4899" alt="Versão atual do BR Patch Hub"></a>
+  <a href="https://github.com/GabrielMichell/br-patch-hub/releases/latest"><img src="https://img.shields.io/github/downloads/GabrielMichell/br-patch-hub/total?label=downloads&color=EC4899" alt="Downloads do BR Patch Hub"></a>
   <br><br>
   <strong><a href="https://github.com/GabrielMichell/br-patch-hub/releases/latest/download/BR-Patch-Hub.exe">⬇️ Baixar</a></strong> ·
   <strong><a href="https://github.com/GabrielMichell/br-patch-hub/releases/latest">Ver a versão atual</a></strong> ·
@@ -88,8 +88,8 @@ Os projetos e suas versões aparecem no catálogo do BR Patch Hub, que pode ser 
   <br>
   <strong>🩺 PC Vital</strong> — seu PC medido em linguagem simples: temperatura, uso, discos e saúde, sem textão técnico.
   <br><br>
-  <img src="https://img.shields.io/github/v/release/GabrielMichell/PC-Vital?label=vers%C3%A3o&color=0EA5B7" alt="Versão atual do PC Vital">
-  <img src="https://img.shields.io/github/downloads/GabrielMichell/PC-Vital/total?label=downloads&color=0EA5B7" alt="Downloads do PC Vital">
+  <a href="https://github.com/GabrielMichell/PC-Vital/releases/latest"><img src="https://img.shields.io/github/v/release/GabrielMichell/PC-Vital?label=vers%C3%A3o&color=0EA5B7" alt="Versão atual do PC Vital"></a>
+  <a href="https://github.com/GabrielMichell/PC-Vital/releases/latest"><img src="https://img.shields.io/github/downloads/GabrielMichell/PC-Vital/total?label=downloads&color=0EA5B7" alt="Downloads do PC Vital"></a>
   <br><br>
   <strong><a href="https://github.com/GabrielMichell/PC-Vital/releases/latest">⬇️ Baixar</a></strong> ·
   <strong><a href="https://github.com/GabrielMichell/PC-Vital">👀 Conhecer</a></strong>
@@ -99,7 +99,7 @@ Os projetos e suas versões aparecem no catálogo do BR Patch Hub, que pode ser 
 <td width="50%" valign="top" align="center">
   <a href="https://github.com/GabrielMichell/Formatou-Pronto"><img src="./assets/capa-formatou-pronto-print.jpg" alt="Formatou? Pronto! — seus programas de volta em um clique" width="100%"></a>
   <br>
-  <strong>📦 Formatou? Pronto!</strong> — formatou o PC? Marque os programas que você quer e ele baixa e instala tudo de uma vez, das fontes oficiais.   <br><br>   <img src="https://img.shields.io/github/v/release/GabrielMichell/Formatou-Pronto?label=vers%C3%A3o&color=0EA5B7" alt="Versão atual do Formatou? Pronto!">   <img src="https://img.shields.io/github/downloads/GabrielMichell/Formatou-Pronto/total?label=downloads&color=0EA5B7" alt="Downloads do Formatou? Pronto!">   <br><br>   <strong><a href="https://github.com/GabrielMichell/Formatou-Pronto/releases/latest">⬇️ Baixar</a></strong> ·   <strong><a href="https://github.com/GabrielMichell/Formatou-Pronto">👀 Conhecer</a></strong>   <br>   <sub>Windows 10/11 64 bits, sem instalar nada. Ele mesmo avisa quando sai versão nova e se atualiza sozinho.</sub>
+  <strong>📦 Formatou? Pronto!</strong> — formatou o PC? Marque os programas que você quer e ele baixa e instala tudo de uma vez, das fontes oficiais.   <br><br>   <a href="https://github.com/GabrielMichell/Formatou-Pronto/releases/latest"><img src="https://img.shields.io/github/v/release/GabrielMichell/Formatou-Pronto?label=vers%C3%A3o&color=0EA5B7" alt="Versão atual do Formatou? Pronto!"></a>   <a href="https://github.com/GabrielMichell/Formatou-Pronto/releases/latest"><img src="https://img.shields.io/github/downloads/GabrielMichell/Formatou-Pronto/total?label=downloads&color=0EA5B7" alt="Downloads do Formatou? Pronto!"></a>   <br><br>   <strong><a href="https://github.com/GabrielMichell/Formatou-Pronto/releases/latest">⬇️ Baixar</a></strong> ·   <strong><a href="https://github.com/GabrielMichell/Formatou-Pronto">👀 Conhecer</a></strong>   <br>   <sub>Windows 10/11 64 bits, sem instalar nada. Ele mesmo avisa quando sai versão nova e se atualiza sozinho.</sub>
 </td>
 </tr>
 </table>
@@ -171,8 +171,8 @@ O [Formatou? Pronto!](https://github.com/GabrielMichell/Formatou-Pronto) é um a
   <br>
   <strong>💜 AutoLurk</strong> — sua live favorita sempre no lurk, dentro do próprio painel, mutada e em 160p.
   <br><br>
-  <img src="https://img.shields.io/github/v/release/GabrielMichell/AutoLurk?label=vers%C3%A3o&color=9146FF" alt="Versão atual do AutoLurk">
-  <img src="https://img.shields.io/github/downloads/GabrielMichell/AutoLurk/total?label=downloads&color=9146FF" alt="Downloads do AutoLurk">
+  <a href="https://github.com/GabrielMichell/AutoLurk/releases/latest"><img src="https://img.shields.io/github/v/release/GabrielMichell/AutoLurk?label=vers%C3%A3o&color=9146FF" alt="Versão atual do AutoLurk"></a>
+  <a href="https://github.com/GabrielMichell/AutoLurk/releases/latest"><img src="https://img.shields.io/github/downloads/GabrielMichell/AutoLurk/total?label=downloads&color=9146FF" alt="Downloads do AutoLurk"></a>
   <br><br>
   <strong><a href="https://github.com/GabrielMichell/AutoLurk/releases/latest">⬇️ Baixar</a></strong> ·
   <strong><a href="https://github.com/GabrielMichell/AutoLurk/blob/main/docs/INSTALACAO.md">📥 Tutorial de instalação</a></strong> ·
